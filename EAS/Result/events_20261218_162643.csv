@@ -1,0 +1,17 @@
+t_s,event,class,conf,snapshot
+0.06,MUNCUL,person,0.89,snapshots/20261218_162643_0000.06_person.jpg
+0.27,MUNCUL,hot dog,0.29,snapshots/20261218_162643_0000.27_hot_dog.jpg
+0.32,MUNCUL,bottle,0.33,snapshots/20261218_162643_0000.32_bottle.jpg
+2.00,MUNCUL,cell phone,0.44,snapshots/20261218_162643_0002.00_cell_phone.jpg
+2.53,MUNCUL,hot dog,0.42,snapshots/20261218_162643_0002.53_hot_dog.jpg
+3.58,MUNCUL,laptop,0.34,snapshots/20261218_162643_0003.58_laptop.jpg
+3.73,MUNCUL,cell phone,0.32,snapshots/20261218_162643_0003.73_cell_phone.jpg
+4.38,MUNCUL,tv,0.26,snapshots/20261218_162643_0004.38_tv.jpg
+4.99,MUNCUL,cell phone,0.36,snapshots/20261218_162643_0004.99_cell_phone.jpg
+5.06,BERHENTI,cell phone,0.31,snapshots/20261218_162643_0005.06_BERHENTI_cell_phone.jpg
+5.12,MUNCUL,remote,0.36,snapshots/20261218_162643_0005.12_remote.jpg
+5.26,MUNCUL,bottle,0.37,snapshots/20261218_162643_0005.26_bottle.jpg
+6.86,MUNCUL,sports ball,0.53,snapshots/20261218_162643_0006.86_sports_ball.jpg
+9.18,MAJU,,,
+9.39,MUNCUL,bottle,0.26,snapshots/20261218_162643_0009.39_bottle.jpg
+10.53,MUNCUL,bottle,0.25,snapshots/20261218_162643_0010.53_bottle.jpg
